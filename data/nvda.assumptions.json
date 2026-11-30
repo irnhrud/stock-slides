@@ -1,0 +1,24 @@
+{
+  "draft": true,
+  "years": 5,
+  "target_return": 0.15,
+  "eps_base": 8.0,
+  "eps_base_source": "прибуток на акцію за останні 12 місяців",
+  "scenarios": [
+    {
+      "name": "bear",
+      "eps_growth": 0.0,
+      "multiple": 15
+    },
+    {
+      "name": "base",
+      "eps_growth": 0.1,
+      "multiple": 20
+    },
+    {
+      "name": "bull",
+      "eps_growth": 0.2,
+      "multiple": 25
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.env
+
+# added by push_to_github.sh
+.env.*
+!.env.example
+venv/
+/env/
+/ml_env/
+node_modules/
+*.pyc
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.next/
+chrome_profile/
+*.log
+*.sqlite
+*.sqlite3
+*.db

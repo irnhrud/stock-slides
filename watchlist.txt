@@ -1,0 +1,22 @@
+# Приклад списку для радара: по одному тикеру на рядок. Замініть на власний.
+# Це не рекомендації, а великі американські компанії для перевірки роботи скрипта.
+NVDA
+MSFT
+GOOGL
+AMZN
+META
+AAPL
+V
+MA
+NFLX
+UBER
+COST
+BKNG
+CRM
+ADBE
+INTU
+SPGI
+MSCI
+FICO
+DASH
+AVGO
